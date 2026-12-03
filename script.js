@@ -395,12 +395,11 @@
   /* ------------------------------------------------------------------------
      6. Contact form
      ------------------------------------------------------------------------
-     The form is UI-only by default. To receive submissions, paste a Formspree,
-     Basin, or serverless endpoint below. When set, the form POSTs FormData to
-     that endpoint and shows a real success state.
+     Submissions are delivered by Web3Forms. The form's hidden access_key input
+     identifies the destination inbox, so no key needs to live in this file.
      ------------------------------------------------------------------------ */
 
-  const FORM_ENDPOINT = ""; // Example: "https://formspree.io/f/your-id"
+  const FORM_ENDPOINT = "https://api.web3forms.com/submit";
 
   const contactForm = $("[data-contact-form]");
 
@@ -499,15 +498,14 @@
       }
     }
 
-    function showSuccess(name, isRealEndpoint) {
+    function showSuccess(name) {
       const firstName = name.trim().split(/\s+/)[0];
 
       if (successName) successName.textContent = firstName ? ", " + firstName : "";
 
       if (successCopy) {
-        successCopy.textContent = isRealEndpoint
-          ? "Your message is on its way. We read every note that reaches the studio and will get back to you as soon as we can."
-          : "This preview form is not connected to a mailbox yet, so your note has not been sent. To start a real conversation today, reach the studio on GitHub.";
+        successCopy.textContent =
+          "Your message is on its way. We read every note that reaches the studio and will get back to you as soon as we can.";
       }
 
       if (formInner) formInner.hidden = true;
@@ -548,18 +546,6 @@
 
       setFormBusy(true);
 
-      if (!FORM_ENDPOINT) {
-        /* UI-only preview. */
-        await new Promise(function (resolve) {
-          window.setTimeout(resolve, 650);
-        });
-        setFormBusy(false);
-        contactForm.reset();
-        updateCharCount();
-        showSuccess(name, false);
-        return;
-      }
-
       try {
         const response = await fetch(FORM_ENDPOINT, {
           method: "POST",
@@ -567,12 +553,18 @@
           headers: { Accept: "application/json" }
         });
 
-        if (!response.ok) throw new Error("Request failed");
+        const result = await response.json().catch(function () {
+          return null;
+        });
+
+        if (!response.ok || !result || result.success !== true) {
+          throw new Error((result && result.message) || "Request failed");
+        }
 
         setFormBusy(false);
         contactForm.reset();
         updateCharCount();
-        showSuccess(name, true);
+        showSuccess(name);
       } catch (error) {
         setFormBusy(false);
         if (formStatus) {
