@@ -7,7 +7,7 @@ A fast, dependency-free static website for **VREVIUM**. Built with semantic HTML
 | File | Purpose |
 | --- | --- |
 | `index.html` | Home: hero, typed animation, mission & vision, focus areas, manifesto, CTA |
-| `about.html` | Studio story, founders Rajat K. Swain and Byours, core focus, principles |
+| `about.html` | Studio story, founders Rajat K. Swain and Bhushan, core focus, principles |
 | `services.html` | Roadmap: development phases shown as a timeline |
 | `contact.html` | Contact form UI and GitHub channel |
 | `style.css` | Design system, themes, layouts, responsive rules, animations |
@@ -20,6 +20,7 @@ A fast, dependency-free static website for **VREVIUM**. Built with semantic HTML
   - **18:00–05:59** → dark mode
   - **06:00–17:59** → light mode
 - A small inline script in each page applies the theme before paint, avoiding a flash.
+- The engine sets `data-theme` on `<html>` and a matching `light-mode`/`dark-mode` class on `<body>` for component-level theme hooks.
 - The nav toggle saves a manual override in `localStorage` under `vrevium-theme`.
 - The footer's **Return to automatic** button clears the override and hands control back to the clock.
 - The theme is re-checked once a minute while a page stays open, and when the tab becomes visible again.
@@ -86,6 +87,8 @@ Loaded from Google Fonts:
 ### Theme colors
 
 All colors live in CSS custom properties at the top of `style.css` under `:root` and `[data-theme="dark"]`.
+
+The footer wordmark uses a layered underglow: `.brand-text-base` draws the static outline and `.brand-text-sweep` paints an animated gradient across the bottom half only. Tune it with `--brand-text-outline`, `--brand-glow-color`, and `--brand-glow-shadow` in the `:root` and `[data-theme="dark"]` token blocks. The sweep is disabled and pinned to a static center glow when `prefers-reduced-motion` is enabled.
 
 ## Accessibility & performance
 

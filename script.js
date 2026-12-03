@@ -98,6 +98,10 @@
     root.setAttribute("data-theme", theme);
     root.style.colorScheme = theme;
 
+    /* Keep body classes in sync for component-level theme hooks. */
+    body.classList.toggle("dark-mode", theme === "dark");
+    body.classList.toggle("light-mode", theme === "light");
+
     if (persist) {
       saveTheme(theme);
     }
