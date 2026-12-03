@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — VREVIUM</title>
+  <meta name="description" content="Meet VREVIUM — an independent innovation studio founded by Rajat K. Swain and Byours, focused on intelligent products, interface systems, and product engineering.">
+  <meta name="theme-color" content="#f3f6f8">
+  <meta name="author" content="VREVIUM">
+  <meta property="og:title" content="About — VREVIUM">
+  <meta property="og:description" content="Two builders, one shared standard. Meet the independent studio behind VREVIUM.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VREVIUM">
+  <meta property="og:url" content="https://vrevium.github.io/about.html">
+  <meta property="og:image" content="https://vrevium.github.io/assets/logo.png">
+  <meta property="og:image:alt" content="VREVIUM — Innovation &amp; Vision">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://vrevium.github.io/about.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    /* Apply the correct theme before first paint to prevent a flash. */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      var hour = new Date().getHours();
+      var fallback = hour >= 18 || hour < 6 ? "dark" : "light";
+      var theme = fallback;
+      try {
+        var saved = localStorage.getItem("vrevium-theme");
+        if (saved === "dark" || saved === "light") theme = saved;
+      } catch (error) {}
+      root.setAttribute("data-theme", theme);
+      root.style.colorScheme = theme;
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#070c1e" : "#f3f6f8");
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="VREVIUM Innovation &amp; Vision — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M8.5 8.5 16 24l7.5-15.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-type">
+          <span class="brand-name">VREVIUM</span>
+          <span class="brand-tagline">Innovation &amp; Vision</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html"><span class="nav-index">01</span>Home</a></li>
+          <li><a class="nav-link is-active" href="about.html" aria-current="page"><span class="nav-index">02</span>About</a></li>
+          <li><a class="nav-link" href="services.html"><span class="nav-index">03</span>Roadmap</a></li>
+          <li><a class="nav-link" href="contact.html"><span class="nav-index">04</span>Contact</a></li>
+        </ul>
+        <div class="nav-footer">
+          <a href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 4.8 18.8 5.1 18.8 5.1c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+            <span>github.com/vrevium</span>
+          </a>
+          <span class="nav-footer-signal"><span class="status-dot"></span> Systems online</span>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="github-link" href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer" aria-label="VREVIUM on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 4.8 18.8 5.1 18.8 5.1c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8a8.5 8.5 0 1 0 11.4 11.4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="about-title">
+      <div class="container">
+        <div class="page-hero-top" data-reveal>
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>About the studio</p>
+          <span class="page-count">02 / 04</span>
+        </div>
+        <h1 id="about-title" data-reveal data-delay="60">Small by design.<br><span class="text-gradient">Ambitious by nature.</span></h1>
+        <div class="page-hero-foot">
+          <p class="page-lede" data-reveal data-delay="120">VREVIUM is an independent innovation studio exploring the frontier between intelligent systems and human experience. We are <strong>Rajat K. Swain</strong> and <strong>Byours</strong> — two builders, one shared standard, and an unreasonable belief in what comes next.</p>
+          <aside class="studio-spec glass" data-reveal data-delay="180" aria-label="Studio index">
+            <div class="spec-head">
+              <span>Studio / Index</span>
+              <span class="status-pill">Active</span>
+            </div>
+            <dl class="spec-list">
+              <div><dt>Mode</dt><dd>Independent</dd></div>
+              <div><dt>Team</dt><dd>02 founders</dd></div>
+              <div><dt>Focus</dt><dd>04 areas</dd></div>
+              <div><dt>Default</dt><dd>Open source</dd></div>
+            </dl>
+            <div class="spec-foot">Vision / engineered in public</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <p class="section-label" data-reveal><span class="label-index">01</span> Story</p>
+        <div class="story-body">
+          <div class="story-lead" data-reveal>
+            <h2 id="story-title">We started with a simple question.</h2>
+            <p class="lead">What if the next era of technology felt less like machinery — and more like momentum?</p>
+          </div>
+          <div class="story-copy" data-reveal data-delay="100">
+            <p>VREVIUM was founded to close the distance between what technology can do and what people can feel. We prototype quickly, think in systems, and refuse to choose between beauty and utility.</p>
+            <p>We are deliberately small. That keeps decisions close to the work, lets us move with intent, and means every detail has a person behind it. The ambition is not to become a large agency; it is to build things that matter and leave the craft better than we found it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="founders-title">
+      <div class="container">
+        <div class="founder-heading">
+          <div>
+            <p class="section-label" data-reveal><span class="label-index">02</span> Founders</p>
+            <h2 id="founders-title" data-reveal data-delay="60">Two builders.<br>One long conversation.</h2>
+          </div>
+          <p data-reveal data-delay="120">We work at the intersection of engineering and experience — close enough to the code to keep promises, and close enough to the design to care about the details.</p>
+        </div>
+
+        <div class="founder-grid">
+          <article class="founder-card" data-index="F / 01" data-reveal>
+            <div class="founder-top">
+              <div class="founder-avatar" aria-hidden="true"><span>RS</span></div>
+              <span class="mono">Founding team</span>
+            </div>
+            <div class="founder-body">
+              <p class="founder-role">Founder — Engineering &amp; Product</p>
+              <h3>Rajat K. Swain</h3>
+              <p>Rajat leads product architecture and the technical direction of VREVIUM. His focus is turning early ideas into systems that are simple on the surface and rigorous underneath — built to be used, understood, and extended.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Product architecture</li>
+              <li>Engineering</li>
+              <li>Systems thinking</li>
+            </ul>
+          </article>
+
+          <article class="founder-card" data-index="F / 02" data-reveal data-delay="100">
+            <div class="founder-top">
+              <div class="founder-avatar" aria-hidden="true"><span>BY</span></div>
+              <span class="mono">Founding team</span>
+            </div>
+            <div class="founder-body">
+              <p class="founder-role">Co-Founder — Design &amp; Experience</p>
+              <h3>Byours</h3>
+              <p>Byours shapes the visual language and human layer of VREVIUM — the interfaces, stories, and details that make complex products feel inevitable. The work is guided by clarity, restraint, and a healthy obsession with how things feel.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Design direction</li>
+              <li>Interaction</li>
+              <li>Brand systems</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="focus" aria-labelledby="about-focus-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label" data-reveal><span class="label-index">03</span> Core focus</p>
+          <div class="section-head-copy">
+            <h2 id="about-focus-title" data-reveal data-delay="60">Where we<br>go deep.</h2>
+            <p data-reveal data-delay="120">Not a menu of services. Three connected disciplines we bring together around a single product problem.</p>
+          </div>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card" data-index="01" data-reveal>
+            <span class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
+            </span>
+            <h3>Applied intelligence</h3>
+            <p>We explore AI as a material, not a feature — building tools that reason in the open, explain themselves, and earn their place in a real workflow.</p>
+          </article>
+          <article class="focus-card" data-index="02" data-reveal data-delay="80">
+            <span class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 9 5-9 5-9-5 9-5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Product engineering</h3>
+            <p>Full-stack systems designed for the real world: fast, resilient, accessible, and documented so the next person can build on them without friction.</p>
+          </article>
+          <article class="focus-card" data-index="03" data-reveal data-delay="160">
+            <span class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 20.5 12 12 20.5 3.5 12 12 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Experience systems</h3>
+            <p>Brand, interface, and motion treated as one continuous language — so a product feels coherent at every scale, from a single state to the whole platform.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="principles-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label" data-reveal><span class="label-index">04</span> Principles</p>
+          <div class="section-head-copy">
+            <h2 id="principles-title" data-reveal data-delay="60">The standard<br>we keep.</h2>
+            <p data-reveal data-delay="120">Four commitments that shape how we decide, build, and hand things over.</p>
+          </div>
+        </div>
+
+        <ol class="principle-list">
+          <li class="principle" data-reveal>
+            <span class="principle-index">01</span>
+            <h3>Clarity is a feature.</h3>
+            <p>If someone has to guess, the work is not finished. We remove ambiguity from the interface, the system, and the conversation.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle-index">02</span>
+            <h3>Build the system, not just the screen.</h3>
+            <p>The interface is one expression of a deeper logic. We design the rules, states, and seams so the product can grow without losing itself.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle-index">03</span>
+            <h3>Open by default.</h3>
+            <p>Share the thinking, document the decisions, and leave a trail. Good work becomes stronger when it can be understood and built upon.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle-index">04</span>
+            <h3>Leave it better.</h3>
+            <p>Every file, conversation, and release should make the next step easier. Craft is not decoration; it is respect for the people who follow.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel glass" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Next / Collaborate</p>
+            <h2>Build the next<br>thing with us.</h2>
+          </div>
+          <div class="cta-copy">
+            <p>If you are working on something that deserves more clarity, more craft, or a sharper point of view — start a conversation.</p>
+            <a class="btn btn-primary" href="contact.html">
+              Open a channel
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="VREVIUM Innovation &amp; Vision — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M8.5 8.5 16 24l7.5-15.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand-type">
+              <span class="brand-name">VREVIUM</span>
+              <span class="brand-tagline">Innovation &amp; Vision</span>
+            </span>
+          </a>
+          <p>An independent innovation studio building intelligent products, expressive interfaces, and the systems that connect them.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <div class="footer-col">
+            <p class="footer-label">Explore</p>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About the studio</a></li>
+              <li><a href="services.html">Roadmap</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-label">Connect</p>
+            <ul>
+              <li>
+                <a href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </li>
+              <li><a href="contact.html#contact-form">Start a conversation</a></li>
+              <li><a href="index.html#focus">Our focus</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <p class="footer-wordmark" aria-hidden="true">VREVIUM</p>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> VREVIUM · Innovation &amp; Vision</p>
+        <p class="footer-theme">Theme: <span data-theme-mode>Auto</span> · <button class="link-button" type="button" data-theme-auto>Auto by local time</button></p>
+        <p>Designed &amp; engineered in the open.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

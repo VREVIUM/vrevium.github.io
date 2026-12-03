@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — VREVIUM</title>
+  <meta name="description" content="Open a channel with VREVIUM. Start a conversation about a product, a partnership, or a problem worth solving.">
+  <meta name="theme-color" content="#f3f6f8">
+  <meta name="author" content="VREVIUM">
+  <meta property="og:title" content="Contact — VREVIUM">
+  <meta property="og:description" content="Have a signal worth building? Open a channel with VREVIUM.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VREVIUM">
+  <meta property="og:url" content="https://vrevium.github.io/contact.html">
+  <meta property="og:image" content="https://vrevium.github.io/assets/logo.png">
+  <meta property="og:image:alt" content="VREVIUM — Innovation &amp; Vision">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://vrevium.github.io/contact.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    /* Apply the correct theme before first paint to prevent a flash. */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      var hour = new Date().getHours();
+      var fallback = hour >= 18 || hour < 6 ? "dark" : "light";
+      var theme = fallback;
+      try {
+        var saved = localStorage.getItem("vrevium-theme");
+        if (saved === "dark" || saved === "light") theme = saved;
+      } catch (error) {}
+      root.setAttribute("data-theme", theme);
+      root.style.colorScheme = theme;
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#070c1e" : "#f3f6f8");
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="VREVIUM Innovation &amp; Vision — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M8.5 8.5 16 24l7.5-15.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-type">
+          <span class="brand-name">VREVIUM</span>
+          <span class="brand-tagline">Innovation &amp; Vision</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html"><span class="nav-index">01</span>Home</a></li>
+          <li><a class="nav-link" href="about.html"><span class="nav-index">02</span>About</a></li>
+          <li><a class="nav-link" href="services.html"><span class="nav-index">03</span>Roadmap</a></li>
+          <li><a class="nav-link is-active" href="contact.html" aria-current="page"><span class="nav-index">04</span>Contact</a></li>
+        </ul>
+        <div class="nav-footer">
+          <a href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 4.8 18.8 5.1 18.8 5.1c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+            <span>github.com/vrevium</span>
+          </a>
+          <span class="nav-footer-signal"><span class="status-dot"></span> Systems online</span>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="github-link" href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer" aria-label="VREVIUM on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 4.8 18.8 5.1 18.8 5.1c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8a8.5 8.5 0 1 0 11.4 11.4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="page-hero-top" data-reveal>
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Contact / Open channel</p>
+          <span class="page-count">04 / 04</span>
+        </div>
+        <h1 id="contact-title" data-reveal data-delay="60">Open a<br><span class="text-gradient">channel.</span></h1>
+        <div class="page-hero-foot">
+          <p class="page-lede" data-reveal data-delay="120">Have a product in mind, a problem worth solving, or a shared signal? Tell us what you are building, what is stuck, and what a good outcome looks like.</p>
+          <dl class="page-facts" data-reveal data-delay="180">
+            <div><dt>Mode</dt><dd>Async-first</dd></div>
+            <div><dt>Base</dt><dd>Remote</dd></div>
+            <div><dt>Channel</dt><dd>GitHub</dd></div>
+            <div><dt>Theme</dt><dd>Time-aware</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="contact-form-title">
+      <div class="container">
+        <div class="contact-layout">
+          <form class="contact-form glass" id="contact-form" data-contact-form novalidate>
+            <div class="form-inner" data-form-inner>
+              <div class="form-head">
+                <div>
+                  <p class="mono">Transmission / 001</p>
+                  <h2 id="contact-form-title">Tell us what you are building.</h2>
+                </div>
+                <p class="form-head-note">No sales sequences. Your note is read by a founder.</p>
+              </div>
+
+              <div class="form-body">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" minlength="2" required aria-describedby="name-error">
+                    <span class="field-error" id="name-error" data-error-for="name"></span>
+                  </div>
+
+                  <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@studio.com" required aria-describedby="email-error">
+                    <span class="field-error" id="email-error" data-error-for="email"></span>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="subject">What is this about?</label>
+                    <div class="select-wrap">
+                      <select id="subject" name="subject" required aria-describedby="subject-error">
+                        <option value="" selected disabled>Select a topic</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="product">Product idea</option>
+                        <option value="open-source">Open source</option>
+                        <option value="press">Speaking / press</option>
+                        <option value="other">Something else</option>
+                      </select>
+                    </div>
+                    <span class="field-error" id="subject-error" data-error-for="subject"></span>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" maxlength="1200" minlength="20" required placeholder="What are you building? What does success look like?" aria-describedby="message-error message-count"></textarea>
+                    <div class="field-meta">
+                      <span>At least 20 characters</span>
+                      <span id="message-count" data-char-count>0 / 1200</span>
+                    </div>
+                    <span class="field-error" id="message-error" data-error-for="message"></span>
+                  </div>
+                </div>
+
+                <p class="form-status" data-form-status role="alert" hidden></p>
+              </div>
+
+              <div class="form-foot">
+                <p class="form-foot-note">Preview form — no data is stored until a form endpoint is connected. Prefer a live channel? Reach us on <a href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+                <button class="btn btn-primary" type="submit">
+                  <span class="spinner" data-submit-spinner hidden aria-hidden="true"></span>
+                  <span data-submit-label>Send message</span>
+                  <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-success" data-form-success role="status" aria-live="polite" tabindex="-1" hidden>
+              <span class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <p class="eyebrow">Transmission complete</p>
+              <h3>Signal received<span data-success-name></span>.</h3>
+              <p data-success-copy>This preview form is not connected to a mailbox yet, so your note has not been sent. To start a real conversation today, reach the studio on GitHub.</p>
+              <div class="success-actions">
+                <button class="btn btn-ghost" type="button" data-form-reset>Write another</button>
+                <a class="btn btn-primary" href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+                  Visit GitHub
+                  <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </form>
+
+          <aside class="side-stack" aria-label="Other ways to connect">
+            <div class="side-card glass">
+              <div class="side-card-head">
+                <span>Channel / 01</span>
+                <span class="status-pill">Open</span>
+              </div>
+              <a class="channel-link" href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+                github.com/vrevium
+                <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <p>Follow the build, explore the work, or open a conversation in the open.</p>
+            </div>
+
+            <div class="side-card glass">
+              <div class="side-card-head">
+                <span>Studio clock</span>
+                <span data-local-zone>Local</span>
+              </div>
+              <div class="clock">
+                <strong data-local-time>--:--:--</strong>
+              </div>
+              <p>Your local time. The site shifts to dark mode after 18:00 and returns to light at 06:00.</p>
+              <div class="clock-schedule">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Time-aware theme · <span data-theme-mode>Auto</span> mode. Override anytime from the nav.</span>
+              </div>
+            </div>
+
+            <div class="side-card glass">
+              <div class="side-card-head">
+                <span>What to expect</span>
+                <span>Async</span>
+              </div>
+              <h3>A real conversation.</h3>
+              <p>Bring the context, not a polished pitch. The best starting points are honest and specific.</p>
+              <ul class="contact-points">
+                <li>What you are building</li>
+                <li>Where it is stuck</li>
+                <li>What a good outcome looks like</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="VREVIUM Innovation &amp; Vision — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M8.5 8.5 16 24l7.5-15.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand-type">
+              <span class="brand-name">VREVIUM</span>
+              <span class="brand-tagline">Innovation &amp; Vision</span>
+            </span>
+          </a>
+          <p>An independent innovation studio building intelligent products, expressive interfaces, and the systems that connect them.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <div class="footer-col">
+            <p class="footer-label">Explore</p>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About the studio</a></li>
+              <li><a href="services.html">Roadmap</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-label">Connect</p>
+            <ul>
+              <li>
+                <a href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </li>
+              <li><a href="contact.html#contact-form">Start a conversation</a></li>
+              <li><a href="index.html#focus">Our focus</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <p class="footer-wordmark" aria-hidden="true">VREVIUM</p>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> VREVIUM · Innovation &amp; Vision</p>
+        <p class="footer-theme">Theme: <span data-theme-mode>Auto</span> · <button class="link-button" type="button" data-theme-auto>Auto by local time</button></p>
+        <p>Designed &amp; engineered in the open.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

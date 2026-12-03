@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap — VREVIUM</title>
+  <meta name="description" content="The VREVIUM roadmap: a deliberate timeline of products, experiments, and systems — from the foundation build to applied intelligence.">
+  <meta name="theme-color" content="#f3f6f8">
+  <meta name="author" content="VREVIUM">
+  <meta property="og:title" content="Roadmap — VREVIUM">
+  <meta property="og:description" content="A roadmap written in signal, not noise. Follow the build in public.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VREVIUM">
+  <meta property="og:url" content="https://vrevium.github.io/services.html">
+  <meta property="og:image" content="https://vrevium.github.io/assets/logo.png">
+  <meta property="og:image:alt" content="VREVIUM — Innovation &amp; Vision">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://vrevium.github.io/services.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    /* Apply the correct theme before first paint to prevent a flash. */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      var hour = new Date().getHours();
+      var fallback = hour >= 18 || hour < 6 ? "dark" : "light";
+      var theme = fallback;
+      try {
+        var saved = localStorage.getItem("vrevium-theme");
+        if (saved === "dark" || saved === "light") theme = saved;
+      } catch (error) {}
+      root.setAttribute("data-theme", theme);
+      root.style.colorScheme = theme;
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#070c1e" : "#f3f6f8");
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="roadmap">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="VREVIUM Innovation &amp; Vision — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M8.5 8.5 16 24l7.5-15.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-type">
+          <span class="brand-name">VREVIUM</span>
+          <span class="brand-tagline">Innovation &amp; Vision</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html"><span class="nav-index">01</span>Home</a></li>
+          <li><a class="nav-link" href="about.html"><span class="nav-index">02</span>About</a></li>
+          <li><a class="nav-link is-active" href="services.html" aria-current="page"><span class="nav-index">03</span>Roadmap</a></li>
+          <li><a class="nav-link" href="contact.html"><span class="nav-index">04</span>Contact</a></li>
+        </ul>
+        <div class="nav-footer">
+          <a href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 4.8 18.8 5.1 18.8 5.1c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+            <span>github.com/vrevium</span>
+          </a>
+          <span class="nav-footer-signal"><span class="status-dot"></span> Systems online</span>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="github-link" href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer" aria-label="VREVIUM on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 4.8 18.8 5.1 18.8 5.1c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8a8.5 8.5 0 1 0 11.4 11.4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="roadmap-title">
+      <div class="container">
+        <div class="page-hero-top" data-reveal>
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Roadmap / Living document</p>
+          <span class="page-count">03 / 04</span>
+        </div>
+        <h1 id="roadmap-title" data-reveal data-delay="60">The road<br><span class="text-gradient">ahead.</span></h1>
+        <div class="page-hero-foot">
+          <p class="page-lede" data-reveal data-delay="120">VREVIUM is built in deliberate arcs. This is where we are, what comes next, and the systems we are working toward — a living map, not a promise of certainty.</p>
+          <dl class="page-facts" data-reveal data-delay="180">
+            <div><dt>Revision</dt><dd>01 / Dec 2026</dd></div>
+            <div><dt>Current phase</dt><dd>Foundation</dd></div>
+            <div><dt>Status</dt><dd>Building now</dd></div>
+            <div><dt>Cadence</dt><dd>Iterative</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="roadmap-banner glass" data-reveal>
+          <div class="current-signal">
+            <span class="status-dot" aria-hidden="true"></span>
+            Current signal
+            <strong>Foundation build</strong>
+          </div>
+          <div class="banner-meta">
+            <span>Rev / 01</span>
+            <span>Updated Dec 2026</span>
+          </div>
+        </div>
+
+        <h2 id="timeline-title" class="sr-only">Development timeline</h2>
+
+        <ol class="timeline">
+          <li class="phase" data-state="now" data-reveal>
+            <span class="phase-marker" aria-hidden="true">01</span>
+            <article class="phase-card">
+              <div class="phase-top">
+                <span class="phase-code">Phase 01<span>Foundation</span></span>
+                <span class="status status-now">Building now</span>
+              </div>
+              <p class="phase-period">Q4 2026 — In progress</p>
+              <h3>Build the substrate.</h3>
+              <p>A coherent foundation for everything that follows: a design language, a public web presence, and open technical standards we can build on for years.</p>
+              <ul class="deliverables" aria-label="Foundation deliverables">
+                <li>Design system</li>
+                <li>Studio platform</li>
+                <li>Open-source rig</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="phase" data-state="next" data-reveal>
+            <span class="phase-marker" aria-hidden="true">02</span>
+            <article class="phase-card">
+              <div class="phase-top">
+                <span class="phase-code">Phase 02<span>Signal Lab</span></span>
+                <span class="status status-next">Next</span>
+              </div>
+              <p class="phase-period">2027 — Q1 to Q2</p>
+              <h3>Give intelligence a point of view.</h3>
+              <p>Prototypes that turn raw information into decisions — transparent AI interfaces, research workflows, and tools that can explain themselves.</p>
+              <ul class="deliverables" aria-label="Signal Lab deliverables">
+                <li>Research assistant</li>
+                <li>Insight engine</li>
+                <li>AI interface studies</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="phase" data-state="planned" data-reveal>
+            <span class="phase-marker" aria-hidden="true">03</span>
+            <article class="phase-card">
+              <div class="phase-top">
+                <span class="phase-code">Phase 03<span>Interface Frontier</span></span>
+                <span class="status status-planned">Planned</span>
+              </div>
+              <p class="phase-period">2027 — Q3 to Q4</p>
+              <h3>Make the screen feel spatial.</h3>
+              <p>Immersive web experiments and a motion language for products that need depth without losing clarity. Ambitious, but never ornamental.</p>
+              <ul class="deliverables" aria-label="Interface Frontier deliverables">
+                <li>WebGL experiments</li>
+                <li>Spatial UX framework</li>
+                <li>Motion system</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="phase" data-state="horizon" data-reveal>
+            <span class="phase-marker" aria-hidden="true">04</span>
+            <article class="phase-card">
+              <div class="phase-top">
+                <span class="phase-code">Phase 04<span>System Intelligence</span></span>
+                <span class="status status-horizon">Horizon</span>
+              </div>
+              <p class="phase-period">2028 →</p>
+              <h3>Connect the pieces.</h3>
+              <p>A modular layer for automated work: agentic workflows, open protocols, and APIs that let small teams operate with uncommon leverage.</p>
+              <ul class="deliverables" aria-label="System Intelligence deliverables">
+                <li>Automation core</li>
+                <li>Developer APIs</li>
+                <li>Partner products</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="mode-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label" data-reveal><span class="label-index">01</span> How we move</p>
+          <div class="section-head-copy">
+            <h2 id="mode-title" data-reveal data-delay="60">Small loops.<br>Long horizon.</h2>
+            <p data-reveal data-delay="120">The roadmap stays useful only if the way we work stays honest. These are the operating habits behind it.</p>
+          </div>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card" data-reveal>
+            <p class="mode-number">Mode / 01</p>
+            <h3>Short cycles.</h3>
+            <p>Prototypes over presentations. We learn in public, adjust quickly, and let real feedback shape the next move.</p>
+          </article>
+          <article class="mode-card" data-reveal data-delay="80">
+            <p class="mode-number">Mode / 02</p>
+            <h3>Senior hands.</h3>
+            <p>The people who shape the idea stay close to the execution. Fewer handoffs, clearer decisions, better work.</p>
+          </article>
+          <article class="mode-card" data-reveal data-delay="160">
+            <p class="mode-number">Mode / 03</p>
+            <h3>Open artifacts.</h3>
+            <p>Documented thinking and reusable foundations. The work should outlive the launch and be easy to build on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="source-title">
+      <div class="container">
+        <div class="source-band glass" data-reveal>
+          <span class="source-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 4.8 18.8 5.1 18.8 5.1c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+          </span>
+          <div>
+            <p class="eyebrow">Open source / GitHub</p>
+            <h2 id="source-title">Follow the build.</h2>
+            <p>The roadmap evolves in public. Explore the work, open a conversation, or watch what ships next.</p>
+          </div>
+          <a class="btn btn-ghost" href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+            github.com/vrevium
+            <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel glass" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Next / Collaborate</p>
+            <h2>Build the next<br>phase with us.</h2>
+          </div>
+          <div class="cta-copy">
+            <p>Have a product idea, a research question, or a system that needs rethinking? The channel is open.</p>
+            <a class="btn btn-primary" href="contact.html">
+              Start a conversation
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="VREVIUM Innovation &amp; Vision — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M8.5 8.5 16 24l7.5-15.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand-type">
+              <span class="brand-name">VREVIUM</span>
+              <span class="brand-tagline">Innovation &amp; Vision</span>
+            </span>
+          </a>
+          <p>An independent innovation studio building intelligent products, expressive interfaces, and the systems that connect them.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <div class="footer-col">
+            <p class="footer-label">Explore</p>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About the studio</a></li>
+              <li><a href="services.html">Roadmap</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-label">Connect</p>
+            <ul>
+              <li>
+                <a href="https://github.com/vrevium" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </li>
+              <li><a href="contact.html#contact-form">Start a conversation</a></li>
+              <li><a href="index.html#focus">Our focus</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <p class="footer-wordmark" aria-hidden="true">VREVIUM</p>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> VREVIUM · Innovation &amp; Vision</p>
+        <p class="footer-theme">Theme: <span data-theme-mode>Auto</span> · <button class="link-button" type="button" data-theme-auto>Auto by local time</button></p>
+        <p>Designed &amp; engineered in the open.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
